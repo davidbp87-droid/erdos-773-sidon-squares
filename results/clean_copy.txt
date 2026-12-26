@@ -1,0 +1,16 @@
+Clean-copy PASS 2026-12-26: copied publish-773 to fresh /tmp/clean-773, ran nice -n 10 python3 verify.py and verify_second.py, exit 0.
+S(150)>=55 OK pair_sums=1540
+S(200)>=66 OK pair_sums=2211
+S(300)>=84 OK pair_sums=3570
+S(400)>=100 OK pair_sums=5050
+S(500)>=115 OK pair_sums=6670
+S(1000)>=170 OK pair_sums=14535
+PASS
+N=150 k=55 difference-check OK
+N=200 k=66 difference-check OK
+N=300 k=84 difference-check OK
+N=400 k=100 difference-check OK
+N=500 k=115 difference-check OK
+N=1000 k=170 difference-check OK
+negative controls OK
+PASS
